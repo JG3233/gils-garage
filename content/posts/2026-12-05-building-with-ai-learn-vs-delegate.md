@@ -3,7 +3,7 @@ title = "Building with AI: learning vs. delegation"
 date = 2026-12-05
 summary = "Define your goals before you start with AI"
 tags = ["ai", "learning"]
-draft = true
+draft = false
 +++
 
 I've been using AI to help me build new projects, learn new topics and skills, and generally improve life for a few years, but until recently I was applying it haphazardly, trying to figure out *exactly* how.
