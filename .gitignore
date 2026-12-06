@@ -27,3 +27,4 @@ crash.log
 # local files
 /local/
 *.env
+.ua/
